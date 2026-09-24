@@ -118,3 +118,11 @@ npx serve .
 ## License
 
 MIT — faça o que quiser. Bifurca, copia, vende, adapta.
+
+<!-- inema-backlink:v1 -->
+## Mais no INEMA.CLUB
+
+- [Ficha completa deste curso](https://www.inema.club/cursos/84-agentejax-construa-seu-agente-de-ia-pessoal/)
+- [Guia: como aprender inteligência artificial](https://www.inema.club/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.inema.club/cursos/)
+<!-- /inema-backlink:v1 -->
