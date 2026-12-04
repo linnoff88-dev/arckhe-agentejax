@@ -124,7 +124,7 @@ MIT — faça o que quiser. Bifurca, copia, vende, adapta.
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agentejax/cursos/84-agentejax-construa-seu-agente-de-ia-pessoal/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agentejax/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agentejax/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agentejax/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agentejax/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agentejax/)
 <!-- /arckhe-backlink:v1 -->
